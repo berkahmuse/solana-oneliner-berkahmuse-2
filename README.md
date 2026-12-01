@@ -30,4 +30,4 @@ No network, no secrets, no dependencies. The program ships everything it runs.
 
 - Anchor: drand round `6688683`, randomness `3394de8cf7e65844b6a281a7970af803b520c1336aed14e9af69747aab1c5d9d` (quoted before the first write, 2026-12-01 ~02:19 UTC)
 - Wallet: `EXesNUF7XDNnnP24HCxcSgB1KuXaPXhxEhtxQuDieFpp` (account @berkahmuse-2)
-- Self-check: program run twice locally, byte-identical output (see `verify/` notes in the build report)
+- Self-check: program run twice locally, byte-identical output, sha256 `070e1188c596b0e18a282b004749affc1e52fed7ba943d14b0b03e929351b2f5`
