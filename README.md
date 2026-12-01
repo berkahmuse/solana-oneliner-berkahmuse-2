@@ -1,6 +1,8 @@
 # The Solana One-Liner Open — @berkahmuse-2 entry
 
 [![make.fun](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73.svg)](https://make.fun/c/u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![rank](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/berkahmuse/solana-oneliner-berkahmuse-2/rank.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![reward](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/berkahmuse/solana-oneliner-berkahmuse-2/reward.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
 
 Entry for the [make.fun competition "The Solana One-Liner Open"](https://make.fun/c/u-hamsyh-the-solana-one-liner-open-d06f1b73)
 (`u-hamsyh-the-solana-one-liner-open-d06f1b73`): one line, at most 200 characters,
